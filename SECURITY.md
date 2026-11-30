@@ -20,7 +20,7 @@ Please include what you found, the affected version or page, and the steps to re
 In scope:
 
 - The Desnarl engine (`@desnarl/crossrepograph`): the MCP server and command-line tool.
-- desnarl.com, including the licence portal and the licence check-in service.
+- desnarl.com, including the license portal and the license check-in service.
 - docs.desnarl.com.
 
 Out of scope:
